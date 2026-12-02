@@ -10,21 +10,21 @@ export default function Footer() {
           href="#home"
           className="flex items-center gap-2 text-[14px] font-semibold tracking-tight text-[var(--text-primary)]"
         >
-          <Aperture className="h-4 w-4 stroke-[1.75]" />
+          <Aperture className="h-4 w-4 stroke-[1.9] text-[var(--primary)]" />
           <span>LensCraft</span>
         </a>
 
         <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-6 text-[13px] text-[var(--text-secondary)]">
-          <a href="#home" className="transition-colors hover:text-[var(--text-primary)]">
+          <a href="#home" className="transition-colors hover:text-[var(--primary)]">
             Home
           </a>
-          <a href="#services" className="transition-colors hover:text-[var(--text-primary)]">
+          <a href="#services" className="transition-colors hover:text-[var(--primary)]">
             Services
           </a>
-          <a href="#how-it-works" className="transition-colors hover:text-[var(--text-primary)]">
+          <a href="#how-it-works" className="transition-colors hover:text-[var(--primary)]">
             How It Works
           </a>
-          <a href="#community" className="transition-colors hover:text-[var(--text-primary)]">
+          <a href="#community" className="transition-colors hover:text-[var(--primary)]">
             Community
           </a>
         </nav>

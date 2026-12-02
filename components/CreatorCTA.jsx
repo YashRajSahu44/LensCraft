@@ -55,7 +55,7 @@ function SketchPortfolioIcon() {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <circle cx="76" cy="32" r="3.5" stroke="var(--ink-color)" strokeWidth="0.95" />
+      <circle cx="76" cy="32" r="3.5" stroke="var(--primary)" strokeWidth="1.15" />
       {/* Tiny signature line below frame */}
       <path
         d="M44 66 L66 66"
@@ -85,12 +85,12 @@ export default function CreatorCTA() {
         >
           <SketchPortfolioIcon />
 
-          <p className="text-[12px] font-medium uppercase tracking-[0.2em] text-[var(--text-muted)]">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.2em] text-[var(--primary)]">
             For Freelancers & Studios
           </p>
           <h2 className="mt-4 text-[32px] font-bold tracking-[-0.03em] leading-[1.15] text-[var(--text-primary)] sm:text-[44px]">
             Good Work Deserves{" "}
-            <span className="font-serif-editorial font-normal italic">
+            <span className="font-serif-editorial font-normal italic text-[var(--primary)]">
               to Be Seen
             </span>
           </h2>
@@ -107,7 +107,7 @@ export default function CreatorCTA() {
               whileHover={{ y: -2, scale: 1.015 }}
               whileTap={{ scale: 0.985 }}
               transition={{ type: "spring", stiffness: 320, damping: 22 }}
-              className="group inline-flex items-center gap-2.5 rounded-full border border-[var(--text-primary)] bg-transparent px-7 py-3.5 text-[14px] font-medium text-[var(--text-primary)] transition-colors hover:bg-[var(--btn-bg)] hover:text-[var(--btn-text)]"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-[var(--primary)] bg-transparent px-7 py-3.5 text-[14px] font-medium text-[var(--primary)] transition-colors hover:bg-[var(--btn-bg)] hover:text-[var(--btn-text)]"
             >
               <span>Join as a Creator</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -131,7 +131,7 @@ export default function CreatorCTA() {
           <h2 className="text-[36px] font-bold tracking-[-0.035em] leading-[1.1] text-[var(--text-primary)] sm:text-[52px]">
             Have Something in Mind?
           </h2>
-          <p className="font-serif-editorial mt-2 text-[34px] font-normal italic tracking-[-0.015em] leading-[1.15] text-[var(--text-primary)] sm:text-[48px]">
+          <p className="font-serif-editorial mt-2 text-[34px] font-normal italic tracking-[-0.015em] leading-[1.15] text-[var(--primary)] sm:text-[48px]">
             Let&apos;s make it happen.
           </p>
 
@@ -146,7 +146,7 @@ export default function CreatorCTA() {
               whileHover={{ y: -2, scale: 1.015 }}
               whileTap={{ scale: 0.985 }}
               transition={{ type: "spring", stiffness: 320, damping: 22 }}
-              className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--btn-bg)] px-8 py-3.5 text-[14px] font-medium text-[var(--btn-text)] shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-colors hover:bg-[var(--btn-hover)]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--btn-bg)] px-8 py-3.5 text-[14px] font-medium text-[var(--btn-text)] shadow-[0_8px_24px_var(--primary-shadow)] transition-colors hover:bg-[var(--btn-hover)]"
             >
               <span>Start Creating</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />

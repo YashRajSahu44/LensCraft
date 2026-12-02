@@ -24,7 +24,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`} suppressHydrationWarning>
-      <body className="antialiased selection:bg-[#111111] selection:text-white">
+      <body className="antialiased selection:bg-[#63c330] selection:text-white">
         {children}
       </body>
     </html>

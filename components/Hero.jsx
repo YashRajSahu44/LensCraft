@@ -70,7 +70,8 @@ export default function Hero() {
             Your Vision
           </span>
           <span className="font-serif-editorial mt-1 text-[35px] font-normal italic tracking-[-0.015em] leading-[1.08] text-[var(--text-primary)] sm:text-[52px] md:text-[62px] lg:text-[74px]">
-            Starts With LensCraft
+            Starts With{" "}
+            <span className="text-[var(--primary)]">LensCraft</span>
           </span>
         </motion.h1>
 
@@ -100,7 +101,7 @@ export default function Hero() {
             whileHover={{ y: -2, scale: 1.015 }}
             whileTap={{ scale: 0.985 }}
             transition={{ type: "spring", stiffness: 320, damping: 22 }}
-            className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--btn-bg)] px-7 py-3.5 text-[14px] font-medium text-[var(--btn-text)] shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-colors hover:bg-[var(--btn-hover)]"
+            className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--btn-bg)] px-7 py-3.5 text-[14px] font-medium text-[var(--btn-text)] shadow-[0_8px_24px_var(--primary-shadow)] transition-colors hover:bg-[var(--btn-hover)]"
           >
             <span>Explore Creators</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -110,7 +111,7 @@ export default function Hero() {
             Looking to hire?{" "}
             <a
               href="#cta"
-              className="font-medium text-[var(--text-primary)] underline decoration-[var(--border-color)] underline-offset-4 transition-colors hover:decoration-[var(--text-primary)]"
+              className="font-medium text-[var(--text-primary)] underline decoration-[var(--primary)] underline-offset-4 transition-colors hover:text-[var(--primary)]"
             >
               Post a Project
             </a>

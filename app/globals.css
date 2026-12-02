@@ -9,9 +9,14 @@
   --text-muted: #888888;
   --border-color: #e5e5e5;
   --ink-color: #171717;
-  --btn-bg: #111111;
+  --primary: #63c330;
+  --primary-hover: #53ad24;
+  --primary-soft: rgba(99, 195, 48, 0.1);
+  --primary-shadow: rgba(99, 195, 48, 0.25);
+  --primary-text: #ffffff;
+  --btn-bg: #63c330;
   --btn-text: #ffffff;
-  --btn-hover: #262626;
+  --btn-hover: #53ad24;
 }
 
 html.dark {
@@ -23,9 +28,14 @@ html.dark {
   --text-muted: #737373;
   --border-color: #262626;
   --ink-color: #e5e5e5;
-  --btn-bg: #f5f5f5;
-  --btn-text: #111111;
-  --btn-hover: #e5e5e5;
+  --primary: #72d43d;
+  --primary-hover: #63c330;
+  --primary-soft: rgba(114, 212, 61, 0.14);
+  --primary-shadow: rgba(114, 212, 61, 0.22);
+  --primary-text: #0c0c0c;
+  --btn-bg: #72d43d;
+  --btn-text: #0c0c0c;
+  --btn-hover: #63c330;
 }
 
 html {

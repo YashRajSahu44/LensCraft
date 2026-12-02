@@ -71,7 +71,7 @@ function SketchDSLR({ className = "" }) {
       <circle cx="24" cy="57" r="3" stroke="var(--ink-color)" strokeWidth="1.1" />
       <circle cx="158" cy="57" r="3" stroke="var(--ink-color)" strokeWidth="1.1" />
       {/* Small focus assist light */}
-      <circle cx="136" cy="56" r="2.5" stroke="var(--ink-color)" strokeWidth="1.05" />
+      <circle cx="136" cy="56" r="2.6" fill="var(--primary)" fillOpacity="0.85" />
 
       {/* Outer Lens Barrel */}
       <circle
@@ -87,8 +87,8 @@ function SketchDSLR({ className = "" }) {
         cx="93"
         cy="80"
         r="20.5"
-        stroke="var(--ink-color)"
-        strokeWidth="1.05"
+        stroke="var(--primary)"
+        strokeWidth="1.15"
         strokeDasharray="3 2"
       />
       {/* Glass Element */}
@@ -211,9 +211,9 @@ function SketchCameraLens({ className = "" }) {
       {/* Aperture iris sketch inside glass */}
       <path
         d="M53 72 L67 74 M67 74 L70 86 M70 86 L58 92 M58 92 L50 84 M50 84 L53 72"
-        stroke="var(--ink-color)"
-        strokeWidth="0.85"
-        strokeOpacity="0.65"
+        stroke="var(--primary)"
+        strokeWidth="1"
+        strokeOpacity="0.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -231,7 +231,7 @@ function SketchCameraLens({ className = "" }) {
         strokeWidth="0.95"
         strokeLinecap="round"
       />
-      <circle cx="127" cy="58" r="1.5" fill="var(--ink-color)" />
+      <circle cx="127" cy="58" r="2" fill="var(--primary)" />
     </svg>
   );
 }
@@ -584,8 +584,8 @@ function SketchStudioWorkstation({ className = "" }) {
       {/* Playhead */}
       <path
         d="M119 81 L119 91"
-        stroke="var(--ink-color)"
-        strokeWidth="1"
+        stroke="var(--primary)"
+        strokeWidth="1.3"
         strokeLinecap="round"
       />
 
@@ -783,9 +783,9 @@ function SketchStar({ className = "" }) {
     <svg viewBox="0 0 24 24" fill="none" className={className}>
       <path
         d="M12 3 C12.4 8.5, 15.5 11.6, 21 12 C15.5 12.4, 12.4 15.5, 12 21 C11.6 15.5, 8.5 12.4, 3 12 C8.5 11.6, 11.6 8.5, 12 3 Z"
-        stroke="var(--ink-color)"
-        strokeWidth="1.1"
-        strokeOpacity="0.65"
+        stroke="var(--primary)"
+        strokeWidth="1.2"
+        strokeOpacity="0.85"
         strokeLinejoin="round"
       />
     </svg>

@@ -40,7 +40,7 @@ export default function Navbar() {
           href="#home"
           className="flex items-center gap-2 text-[15px] font-bold tracking-tight text-[var(--text-primary)] transition-opacity hover:opacity-80"
         >
-          <Aperture className="h-[18px] w-[18px] stroke-[1.75]" />
+          <Aperture className="h-[18px] w-[18px] stroke-[1.9] text-[var(--primary)]" />
           <span>LensCraft</span>
         </a>
 
@@ -50,7 +50,7 @@ export default function Navbar() {
             <li key={item.label}>
               <a
                 href={item.href}
-                className="text-[13.5px] font-normal text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                className="text-[13.5px] font-normal text-[var(--text-secondary)] transition-colors hover:text-[var(--primary)]"
               >
                 {item.label}
               </a>

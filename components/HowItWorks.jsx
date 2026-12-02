@@ -39,7 +39,7 @@ export default function HowItWorks() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         className="mx-auto max-w-[580px] text-center"
       >
-        <p className="text-[12px] font-medium uppercase tracking-[0.2em] text-[var(--text-muted)]">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.2em] text-[var(--primary)]">
           The Process
         </p>
         <h2 className="mt-4 text-[32px] font-bold tracking-[-0.03em] leading-[1.15] text-[var(--text-primary)] sm:text-[42px]">
@@ -65,7 +65,7 @@ export default function HowItWorks() {
             className="relative flex flex-col border-l border-[var(--border-color)] pl-6 md:border-l-0 md:border-t md:pt-8 md:pl-0"
           >
             <div className="flex items-baseline gap-3">
-              <span className="font-serif-editorial text-[28px] italic text-[var(--text-primary)]">
+              <span className="font-serif-editorial text-[28px] italic text-[var(--primary)]">
                 {step.number}.
               </span>
               <h3 className="text-[20px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]">

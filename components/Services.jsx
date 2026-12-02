@@ -55,12 +55,14 @@ export default function Services() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         className="mx-auto max-w-[600px] text-center"
       >
-        <p className="text-[12px] font-medium uppercase tracking-[0.2em] text-[var(--text-muted)]">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.2em] text-[var(--primary)]">
           Creative Disciplines
         </p>
         <h2 className="mt-4 text-[32px] font-bold tracking-[-0.03em] leading-[1.15] text-[var(--text-primary)] sm:text-[42px]">
           Everything You Need to{" "}
-          <span className="font-serif-editorial font-normal italic">Create</span>
+          <span className="font-serif-editorial font-normal italic text-[var(--primary)]">
+            Create
+          </span>
         </h2>
         <p className="mt-4 text-[15px] leading-[1.7] text-[var(--text-secondary)]">
           Curated visual specialists across every stage of production—from the
@@ -83,10 +85,10 @@ export default function Services() {
                 ease: [0.22, 1, 0.36, 1],
               }}
               whileHover={{ y: -3 }}
-              className="group flex flex-col justify-between rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-colors duration-200 hover:border-[var(--text-primary)]"
+              className="group flex flex-col justify-between rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-colors duration-200 hover:border-[var(--primary)]"
             >
               <div>
-                <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-color)] text-[var(--text-primary)] transition-colors duration-200 group-hover:border-[var(--text-primary)]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-color)] text-[var(--text-primary)] transition-colors duration-200 group-hover:border-[var(--primary)] group-hover:bg-[var(--primary-soft)] group-hover:text-[var(--primary)]">
                   <Icon className="h-[18px] w-[18px] stroke-[1.35]" />
                 </div>
                 <h3 className="mt-6 text-[16px] font-semibold tracking-[-0.015em] text-[var(--text-primary)]">
@@ -96,7 +98,7 @@ export default function Services() {
                   {service.description}
                 </p>
               </div>
-              <div className="mt-6 h-[1px] w-6 bg-[var(--border-color)] transition-all duration-300 group-hover:w-12 group-hover:bg-[var(--text-primary)]" />
+              <div className="mt-6 h-[1.5px] w-6 bg-[var(--border-color)] transition-all duration-300 group-hover:w-12 group-hover:bg-[var(--primary)]" />
             </motion.div>
           );
         })}

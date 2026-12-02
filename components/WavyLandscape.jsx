@@ -78,8 +78,8 @@ export default function WavyLandscape() {
             {/* Foreground gentle sweep dipping beneath CTA */}
             <path
               d="M-40 172 C 80 158, 170 126, 285 132 C 405 138, 495 168, 635 170 C 775 172, 875 152, 995 142 C 1110 132, 1245 148, 1490 162"
-              stroke="var(--ink-color)"
-              strokeWidth="1.1"
+              stroke="var(--primary)"
+              strokeWidth="1.25"
               strokeOpacity="0.55"
               strokeLinecap="round"
             />
