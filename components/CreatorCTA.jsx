@@ -161,7 +161,7 @@ export default function CreatorCTA() {
 
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <motion.a
-                href="#cta"
+                href="/login"
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 transition={{ type: "spring", stiffness: 320, damping: 22 }}
@@ -232,7 +232,7 @@ export default function CreatorCTA() {
 
           <div className="mt-9 flex justify-center">
             <motion.a
-              href="#home"
+              href="/login"
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={{ type: "spring", stiffness: 320, damping: 22 }}

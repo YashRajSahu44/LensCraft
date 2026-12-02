@@ -110,7 +110,7 @@ export default function Hero() {
           <p className="mt-4 text-[13.5px] text-[var(--text-secondary)]">
             Looking to hire?{" "}
             <a
-              href="#cta"
+              href="/login"
               className="font-medium text-[var(--text-primary)] underline decoration-[var(--primary)] underline-offset-4 transition-colors hover:text-[var(--primary)]"
             >
               Post a Project

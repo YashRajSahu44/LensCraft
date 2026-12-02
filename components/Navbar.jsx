@@ -63,7 +63,7 @@ export default function Navbar() {
         {/* Right: Single Get Started CTA + Theme Toggle */}
         <div className="flex items-center gap-2">
           <motion.a
-            href="#cta"
+            href="/login"
             whileHover={{ y: -1 }}
             whileTap={{ scale: 0.97 }}
             className="group inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--btn-bg)] px-4 py-1.5 text-[12.5px] font-semibold text-[var(--btn-text)] shadow-[2px_2px_0px_var(--ink-color)] transition-colors hover:bg-[var(--btn-hover)] sm:text-[13px]"
@@ -117,7 +117,7 @@ export default function Navbar() {
               ))}
               <li className="border-t border-[var(--border-color)] pt-2">
                 <a
-                  href="#cta"
+                  href="/login"
                   onClick={() => setMobileOpen(false)}
                   className="block rounded-xl px-3 py-2 text-[14px] font-semibold text-[var(--primary)]"
                 >
