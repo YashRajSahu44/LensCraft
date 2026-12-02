@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Aperture, Moon, Sun, Menu, X } from "lucide-react";
+import { Aperture, Moon, Sun, Menu, X, ArrowRight } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -33,24 +33,26 @@ export default function Navbar() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         aria-label="Primary navigation"
-        className="flex w-full max-w-[860px] items-center justify-between rounded-full border border-[var(--border-color)] bg-[var(--bg-elevated)] px-4 py-2 shadow-[0_2px_18px_rgba(0,0,0,0.04)] backdrop-blur-md sm:px-5"
+        className="flex w-full max-w-[880px] items-center justify-between rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--bg-card)] px-3 py-2 shadow-[3px_3px_0px_var(--ink-color)] sm:px-4"
       >
-        {/* Left: Logo + Minimal Aperture Icon */}
+        {/* Left: Brand Badge + Wordmark */}
         <a
           href="#home"
-          className="flex items-center gap-2 text-[15px] font-bold tracking-tight text-[var(--text-primary)] transition-opacity hover:opacity-80"
+          className="group flex items-center gap-2.5 pl-1 text-[15px] font-bold tracking-tight text-[var(--text-primary)]"
         >
-          <Aperture className="h-[18px] w-[18px] stroke-[1.9] text-[var(--primary)]" />
+          <span className="flex h-7 w-7 items-center justify-center rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--primary)] text-white transition-transform duration-200 group-hover:rotate-45">
+            <Aperture className="h-4 w-4 stroke-[2]" />
+          </span>
           <span>LensCraft</span>
         </a>
 
         {/* Center Navigation Links */}
-        <ul className="hidden items-center gap-6 md:flex">
+        <ul className="hidden items-center gap-1 md:flex">
           {navLinks.map((item) => (
             <li key={item.label}>
               <a
                 href={item.href}
-                className="text-[13.5px] font-normal text-[var(--text-secondary)] transition-colors hover:text-[var(--primary)]"
+                className="rounded-full px-3.5 py-1.5 text-[13.5px] font-medium text-[var(--text-secondary)] transition-colors hover:bg-[var(--primary-soft)] hover:text-[var(--text-primary)]"
               >
                 {item.label}
               </a>
@@ -58,22 +60,23 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Right: Single Primary CTA + Theme Toggle */}
+        {/* Right: Single Get Started CTA + Theme Toggle */}
         <div className="flex items-center gap-2">
           <motion.a
             href="#cta"
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center rounded-full bg-[var(--btn-bg)] px-4 py-1.5 text-[12.5px] font-medium text-[var(--btn-text)] transition-colors hover:bg-[var(--btn-hover)] sm:text-[13px]"
+            whileHover={{ y: -1 }}
+            whileTap={{ scale: 0.97 }}
+            className="group inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--btn-bg)] px-4 py-1.5 text-[12.5px] font-semibold text-[var(--btn-text)] shadow-[2px_2px_0px_var(--ink-color)] transition-colors hover:bg-[var(--btn-hover)] sm:text-[13px]"
           >
-            Get Started
+            <span>Get Started</span>
+            <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
           </motion.a>
 
           <button
             type="button"
             onClick={toggleTheme}
             aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
-            className="flex h-8 w-8 items-center justify-center rounded-full border border-[var(--border-color)] text-[var(--text-secondary)] transition-colors hover:border-[var(--text-primary)] hover:text-[var(--text-primary)]"
+            className="flex h-8 w-8 items-center justify-center rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--bg-primary)] text-[var(--text-primary)] transition-colors hover:bg-[var(--primary-soft)]"
           >
             {dark ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
           </button>
@@ -83,7 +86,7 @@ export default function Navbar() {
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            className="flex h-8 w-8 items-center justify-center rounded-full border border-[var(--border-color)] text-[var(--text-primary)] md:hidden"
+            className="flex h-8 w-8 items-center justify-center rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--bg-primary)] text-[var(--text-primary)] md:hidden"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -98,15 +101,15 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="mt-2 w-full max-w-[860px] rounded-2xl border border-[var(--border-color)] bg-[var(--bg-elevated)] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.06)] backdrop-blur-md md:hidden"
+            className="mt-2.5 w-full max-w-[880px] rounded-2xl border-[1.5px] border-[var(--ink-color)] bg-[var(--bg-card)] p-4 shadow-[4px_4px_0px_var(--ink-color)] md:hidden"
           >
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-2">
               {navLinks.map((item) => (
                 <li key={item.label}>
                   <a
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg px-2 py-1.5 text-[14px] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                    className="block rounded-xl px-3 py-2 text-[14px] font-medium text-[var(--text-secondary)] transition-colors hover:bg-[var(--primary-soft)] hover:text-[var(--text-primary)]"
                   >
                     {item.label}
                   </a>
@@ -116,9 +119,9 @@ export default function Navbar() {
                 <a
                   href="#cta"
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg px-2 py-1.5 text-[14px] font-medium text-[var(--primary)]"
+                  className="block rounded-xl px-3 py-2 text-[14px] font-semibold text-[var(--primary)]"
                 >
-                  Get Started
+                  Get Started →
                 </a>
               </li>
             </ul>
