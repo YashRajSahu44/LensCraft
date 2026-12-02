@@ -58,22 +58,15 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Right: Actions + Optional Theme Toggle */}
+        {/* Right: Single Primary CTA + Theme Toggle */}
         <div className="flex items-center gap-2">
-          <a
-            href="#cta"
-            className="hidden rounded-full px-3 py-1.5 text-[13px] font-medium text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)] sm:inline-flex"
-          >
-            Login
-          </a>
-
           <motion.a
-            href="#community"
+            href="#cta"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             className="inline-flex items-center rounded-full bg-[var(--btn-bg)] px-4 py-1.5 text-[12.5px] font-medium text-[var(--btn-text)] transition-colors hover:bg-[var(--btn-hover)] sm:text-[13px]"
           >
-            Join as Creator
+            Get Started
           </motion.a>
 
           <button
@@ -123,9 +116,9 @@ export default function Navbar() {
                 <a
                   href="#cta"
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg px-2 py-1.5 text-[14px] font-medium text-[var(--text-primary)]"
+                  className="block rounded-lg px-2 py-1.5 text-[14px] font-medium text-[var(--primary)]"
                 >
-                  Login
+                  Get Started
                 </a>
               </li>
             </ul>
