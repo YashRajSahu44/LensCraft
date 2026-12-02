@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 export default function WavyLandscape() {
   return (
     <div
-      className="pointer-events-none relative w-full overflow-hidden select-none"
+      className="pointer-events-none relative w-full overflow-hidden opacity-45 select-none"
       aria-hidden="true"
     >
       <motion.div

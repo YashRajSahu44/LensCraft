@@ -53,7 +53,7 @@ export default function Hero() {
       id="home"
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative flex min-h-[760px] flex-col justify-between overflow-hidden pt-44 pb-8 sm:min-h-[820px] sm:pt-44 md:min-h-screen md:pt-44"
+      className="relative flex min-h-[760px] flex-col justify-between overflow-hidden pt-44 pb-8 sm:min-h-[820px] sm:pt-48 md:min-h-screen md:pt-48"
     >
       {/* Hand-drawn floating photography illustrations with mouse parallax */}
       <HeroIllustrations smoothX={smoothX} smoothY={smoothY} />
