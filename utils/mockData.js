@@ -1,0 +1,141 @@
+export const ORDER_STATUSES = {
+  PENDING_PAYMENT: "PENDING_PAYMENT",
+  ACTIVE: "ACTIVE",
+  IN_PROGRESS: "IN_PROGRESS",
+  DELIVERED: "DELIVERED",
+  REVISION_REQUESTED: "REVISION_REQUESTED",
+  COMPLETED: "COMPLETED",
+  CANCELLED: "CANCELLED",
+  PAYMENT_FAILED: "PAYMENT_FAILED",
+};
+
+export const mockDashboardStats = {
+  activeOrders: 4,
+  completedOrders: 18,
+  pendingProposals: 5,
+  earnings: {
+    total: 8420,
+    available: 3150,
+    pending: 1240,
+    monthlyDelta: "+18.4%",
+  },
+};
+
+export const mockOrders = [
+  {
+    id: "ORD-1042",
+    title: "Autumn Lookbook Editorial Shoot",
+    serviceCategory: "Photography",
+    clientName: "Elena Studio",
+    freelancerName: "Maya Lin",
+    price: 2400,
+    deadline: "2026-12-14",
+    status: ORDER_STATUSES.DELIVERED,
+    rolePerspective: "CLIENT",
+  },
+  {
+    id: "ORD-1041",
+    title: "Product Launch Reel (4K 60fps)",
+    serviceCategory: "Video Editing",
+    clientName: "Kova Wear",
+    freelancerName: "Devon Brooks",
+    price: 1850,
+    deadline: "2026-12-18",
+    status: ORDER_STATUSES.IN_PROGRESS,
+    rolePerspective: "CLIENT",
+  },
+  {
+    id: "ORD-1039",
+    title: "Minimalist Title Sequence & Motion Pack",
+    serviceCategory: "Motion Graphics",
+    clientName: "Nordic Press",
+    freelancerName: "Maya Lin",
+    price: 950,
+    deadline: "2026-12-20",
+    status: ORDER_STATUSES.ACTIVE,
+    rolePerspective: "FREELANCER",
+  },
+  {
+    id: "ORD-1036",
+    title: "Studio Portrait Color Grading & Retouch",
+    serviceCategory: "Photo Retouching",
+    clientName: "Atelier Zero",
+    freelancerName: "Elena Rostova",
+    price: 680,
+    deadline: "2026-12-11",
+    status: ORDER_STATUSES.REVISION_REQUESTED,
+    rolePerspective: "FREELANCER",
+  },
+  {
+    id: "ORD-1032",
+    title: "Architectural Documentary Short",
+    serviceCategory: "Cinematography",
+    clientName: "FrameHouse",
+    freelancerName: "Sora Takahashi",
+    price: 3200,
+    deadline: "2026-12-04",
+    status: ORDER_STATUSES.COMPLETED,
+    rolePerspective: "CLIENT",
+  },
+];
+
+export const mockProposals = [
+  {
+    id: "PROP-209",
+    projectTitle: "Resort Campaign Video Edit",
+    applicantOrClient: "Devon Brooks",
+    proposedPrice: 1650,
+    deliveryDays: 5,
+    status: "PENDING",
+    direction: "RECEIVED",
+  },
+  {
+    id: "PROP-207",
+    projectTitle: "Monochrome Brand Lookbook",
+    applicantOrClient: "Atelier Lumiere",
+    proposedPrice: 2100,
+    deliveryDays: 7,
+    status: "PENDING",
+    direction: "SENT",
+  },
+  {
+    id: "PROP-204",
+    projectTitle: "E-commerce Footwear Retouching",
+    applicantOrClient: "Kieran Vance",
+    proposedPrice: 540,
+    deliveryDays: 3,
+    status: "PENDING",
+    direction: "RECEIVED",
+  },
+];
+
+export const mockRecentActivity = [
+  {
+    id: "act-1",
+    type: "DELIVERABLE",
+    title: "Deliverables uploaded for Autumn Lookbook Editorial Shoot",
+    meta: "ORD-1042 • 24 mins ago",
+    href: "/dashboard",
+  },
+  {
+    id: "act-2",
+    type: "PROPOSAL",
+    title: "New proposal received from Devon Brooks ($1,650)",
+    meta: "Resort Campaign Video Edit • 2 hours ago",
+    href: "/dashboard",
+  },
+  {
+    id: "act-3",
+    type: "PAYMENT",
+    title: "Settlement released for Architectural Documentary Short",
+    meta: "+$2,880 net • Yesterday",
+    href: "/dashboard",
+  },
+  {
+    id: "act-4",
+    type: "REVISION",
+    title: "Revision note added on Studio Portrait Color Grading",
+    meta: "ORD-1036 • 2 days ago",
+    href: "/dashboard",
+  },
+];

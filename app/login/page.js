@@ -5,19 +5,29 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import { Aperture, ArrowLeft, ArrowRight, Moon, Sun, Sparkles } from "lucide-react";
+import { useAuth } from "@/context/AuthContext";
 
 export default function LoginPage() {
   const router = useRouter();
+  const { login, register, isAuthenticated, loading } = useAuth();
   const [mode, setMode] = useState("signin"); // "signin" | "signup"
   const [role, setRole] = useState("client"); // "client" | "creator"
   const [name, setName] = useState("");
   const [email, setEmail] = useState("maya@lenscraft.studio");
   const [password, setPassword] = useState("••••••••");
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
     setDark(document.documentElement.classList.contains("dark"));
   }, []);
+
+  useEffect(() => {
+    if (!loading && isAuthenticated) {
+      router.replace("/dashboard");
+    }
+  }, [loading, isAuthenticated, router]);
 
   const toggleTheme = () => {
     const next = !dark;
@@ -25,24 +35,23 @@ export default function LoginPage() {
     document.documentElement.classList.toggle("dark", next);
   };
 
-  const handleAuth = (e) => {
+  const handleAuth = async (e) => {
     e.preventDefault();
-    const displayName =
-      name.trim() ||
-      (email.split("@")[0]
-        ? email.split("@")[0].charAt(0).toUpperCase() +
-          email.split("@")[0].slice(1)
-        : "Maya Lin");
-
-    localStorage.setItem(
-      "lenscraft_user",
-      JSON.stringify({
-        name: displayName,
-        email: email.trim() || "maya@lenscraft.studio",
-        role,
-      })
-    );
-    router.push("/dashboard");
+    setErrorMsg("");
+    setSubmitting(true);
+    try {
+      if (mode === "signin") {
+        await login({ email, password, role });
+      } else {
+        await register({ name, email, password, role });
+      }
+    } catch (err) {
+      setErrorMsg(
+        err?.response?.data?.message || "Unable to sign in. Please try again."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -242,16 +251,25 @@ export default function LoginPage() {
                 />
               </div>
 
+              {errorMsg && (
+                <p className="rounded-xl border border-red-300 bg-red-50 px-3.5 py-2 text-[12.5px] font-medium text-red-700">
+                  {errorMsg}
+                </p>
+              )}
+
               <motion.button
                 type="submit"
+                disabled={submitting}
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.98 }}
-                className="group mt-2 flex w-full items-center justify-center gap-2 rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--btn-bg)] px-6 py-3.5 text-[14px] font-semibold text-[var(--btn-text)] shadow-[3px_3px_0px_var(--ink-color)] transition-colors hover:bg-[var(--btn-hover)]"
+                className="group mt-2 flex w-full items-center justify-center gap-2 rounded-full border-[1.5px] border-[var(--ink-color)] bg-[var(--btn-bg)] px-6 py-3.5 text-[14px] font-semibold text-[var(--btn-text)] shadow-[3px_3px_0px_var(--ink-color)] transition-colors hover:bg-[var(--btn-hover)] disabled:opacity-60"
               >
                 <span>
-                  {mode === "signin"
-                    ? "Sign In to LensCraft"
-                    : "Create My Account"}
+                  {submitting
+                    ? "Signing in..."
+                    : mode === "signin"
+                      ? "Sign In to LensCraft"
+                      : "Create My Account"}
                 </span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </motion.button>
